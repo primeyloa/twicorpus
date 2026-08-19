@@ -23,9 +23,6 @@ Word data is derived from:
 
 - GhanaNLP Community, *Twi Words Speech-Text Parallel Dataset* (2025).
   https://huggingface.co/datasets/michsethowusu/twi-words-speech-text-parallel
-- WAXAL: A Large-Scale Multilingual African Language Speech Corpus (Google Research, 2026), Akan subset.
-  Licensed CC-BY-4.0.
-  https://research.google/blog/waxal-a-large-scale-open-resource-for-african-language-speech-technology/
 
 See `NOTICE` for full attribution details.
 
