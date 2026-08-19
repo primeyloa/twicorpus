@@ -1,0 +1,24 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "twicorpus"
+version = "0.1.0"
+description = "Twi (Akan) word lists and corpora for NLP, in the style of nltk.corpus"
+readme = "README.md"
+requires-python = ">=3.8"
+license = {text = "MIT"}
+authors = [{name = "Benedict Amoako", email = "aceyloa@proton.me"}]
+keywords = ["twi", "akan", "nlp", "ghana", "corpus", "african languages"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Topic :: Text Processing :: Linguistic",
+]
+
+[project.urls]
+Homepage = "https://github.com/primeyloa/twicorpus"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/twicorpus"]
